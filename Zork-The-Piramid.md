@@ -7,7 +7,7 @@ My version of Zork.
 https://github.com/AlfonsoSanchez/Zork-The-piramid.git
 
 ###Game map:
- Zork-The-piramid/gamemap.png
+https://github.com/AlfonsoSanchez/Zork-The-piramid/blob/master/gamemap.png
 
 ####Contact
 alfonsosanchez1896@gmail.com
